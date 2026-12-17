@@ -323,7 +323,7 @@ footer.yr-foot .yr-payrow{margin:14px 0 0}
 
 /* Round 6: stock photos, clickable card bios, contact form */
 .yr-art.has-photo{background:#fff}
-.yr-photo{width:100%;height:100%;object-fit:cover;display:block}
+.yr-photo{width:100%;height:100%;object-fit:contain;display:block}
 .yr-bio{display:block;margin-top:8px;color:var(--ink);font-size:var(--fs-sm);line-height:1.5;text-decoration:none}
 .yr-bio:hover{text-decoration:underline}
 .yr-cform{max-width:640px;margin-top:10px}
@@ -340,3 +340,5 @@ footer.yr-foot .yr-payrow{margin:14px 0 0}
 .yr-badge.extreme,.yr-corner.extreme{background:#7A1220}
 .yr-badge.medium,.yr-corner.medium{background:var(--violet)}
 .yr-badge.mild,.yr-corner.mild{background:#3D5A80}
+
+.yr-hero .yr-card{color:var(--ink)}.yr-hero .yr-card a{color:inherit}.yr-corner{left:-34px;width:132px}
